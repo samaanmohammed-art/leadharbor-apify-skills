@@ -3,19 +3,20 @@
 <meta name="description" content="Honest comparison of Google Maps lead/email scrapers on Apify: price per 1,000 leads, users, email checking, and where each wins."><style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;margin:0 auto;padding:32px 20px;color:#17202a;line-height:1.55}h1{font-size:28px;line-height:1.2}table{border-collapse:collapse;width:100%;margin:20px 0;font-size:15px}th,td{border:1px solid #d5dbdb;padding:10px;text-align:left}th{background:#f4f6f7}.us{background:#eaf7ee;font-weight:600}.note{background:#fef9e7;border:1px solid #f5e6a8;padding:14px 16px;border-radius:8px}.cta{display:inline-block;background:#14532d;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}footer{color:#666;font-size:13px;margin-top:36px}</style></head><body>
 <h1>Google Maps Email Extractors on Apify, Compared Honestly</h1>
 <p>A Maps listing without an email is a dead lead. The big Google Maps scrapers return everything about a place; the leadharbor extractor focuses on outreach-ready rows — MX-checked business emails, phones and owner details where available. It is not the biggest or the cheapest. Here is the full picture, including our all-in cost.</p>
-<table><tr><th>Actor</th><th>Price / 1,000</th><th>Users (approx.)</th><th>Where it wins</th></tr>
-<tr><td>compass Google Maps Scraper</td><td>—</td><td>~745K</td><td>Dominant general Maps scraper; huge reviews/track record</td></tr>
-<tr><td>lukaskrivka Google Maps</td><td>—</td><td>~97K</td><td>Large established alternative</td></tr>
-<tr><td>apivault Maps Email</td><td>$0.50</td><td>—</td><td>Cheaper per lead than us</td></tr>
-<tr><td>x_guru Maps Email</td><td>$1.50</td><td>~478</td><td>Same headline price, more users than us</td></tr>
-<tr class="us"><td>leadharbor Maps Email (ours)</td><td>$1.50 per 1,000 leads (~$1.64–1.73 all-in in search mode)</td><td>~100</td><td>MX-checked emails + owners, outreach-ready rows, MCP-ready</td></tr></table>
+<table><tr><th>Actor</th><th>Price on the free plan (read 21 Dec 2026)</th><th>Users: total / monthly</th><th>Where it wins</th></tr>
+<tr><td>compass Google Maps Scraper (Apify)</td><td>$4.00 / 1,000 places; contacts enrichment +$2.00 / 1,000; email verification add-on $0.10 per lead</td><td>749,289 / 49,992</td><td>Deepest place data (reviews, images, hours), run by Apify</td></tr>
+<tr><td>lukaskrivka Google Maps Email Extractor (Apify)</td><td>$5.00 / 1,000 places; contacts enrichment +$2.50 / 1,000</td><td>97,040 / 1,832</td><td>Official, social profiles and leads enrichment add-ons</td></tr>
+<tr><td>vortex_data Google Maps Scraper</td><td>$1.00 / 1,000 places; +$1.50 / 1,000 with contact details</td><td>6,148 / 824</td><td>Fast, cheap raw place data</td></tr>
+<tr><td>x_guru Google Maps Email Extractor</td><td>$3.00 / 1,000 saved email leads (cheaper on paid tiers)</td><td>495 / 118</td><td>Pays only for leads with an email, more users than us</td></tr>
+<tr><td>leadsbrary Google Maps Email Extractor</td><td>$3.00 / 1,000 results</td><td>1,759 / 46</td><td>Reviews and opening hours options</td></tr>
+<tr class="us"><td>leadharbor Google Maps Email Extractor (ours)</td><td>$1.50 / 1,000 leads with an email, plus the Maps search step (about $0.07 / 1,000 places); enrich an existing Maps dataset with no second Maps bill</td><td>100 / 3</td><td>Lowest free-plan price among the per email lead actors in this table; MX status on every email; owner name when published; website quality signals</td></tr></table>
 <h2>Our cost, disclosed plainly</h2>
-<p>Search mode runs a Google Maps search Actor billed separately by Apify, so the honest all-in figure is roughly $1.64–$1.73 per 1,000 leads, not just the $1.50 headline. If you need raw place data at maximum scale, compass is the safer default. If you need the cheapest leads and will clean them yourself, apivault undercuts us.</p>
+<p>Search mode runs a Google Maps search Actor billed separately by Apify, so the honest all-in figure is roughly $1.64–$1.73 per 1,000 leads, not just the $1.50 headline. If you need raw place data at maximum scale, compass is the safer default. Actors that charge per place, such as vortex_data, can cost less if you want every place and not only those with an email.</p>
 <h2>Where the leaders genuinely win</h2>
 <ul><li>Scale and social proof (compass ~745K users).</li><li>General place data depth (reviews, photos, hours) beyond contact details.</li><li>Lower raw price options exist.</li></ul>
 <h2>Where leadharbor wins</h2>
-<ul><li>Emails are MX-checked, so dead domains are filtered before you mail.</li><li>Owner details where available, phones, clean flat rows for Sheets/CRM.</li><li>AI-agent ready: MCP endpoint + agent skill, cost quotable before running.</li></ul>
-<p>Not every business publishes an email — in a measured Dec 2026 example about 45% of listings had one. MX-checked means the domain accepts mail, not that a specific inbox is monitored.</p>
+<ul><li>Emails are MX-checked: a business whose only address is on a domain with no mail server is not delivered or charged (when you ask for rows with email only).</li><li>Owner details where available, phones, clean flat rows for Sheets/CRM.</li><li>AI-agent ready: MCP endpoint + agent skill, cost quotable before running.</li></ul>
+<p>Not every business publishes an email — in a test on 18 Dec 2026 about 45% of listings had one, measured before dead-domain rows were dropped. MX-checked means the domain accepts mail, not that a specific inbox is monitored.</p>
 <p><a class="cta" href="https://apify.com/leadharbor/google-maps-verified-email-scraper">Try leadharbor Google Maps Email Extractor</a></p>
 <div class="note">Figures from our Dec 2026 Apify Store audit; user counts and prices change — check each Store page before a large run. This page is published by leadharbor, the Actor's author.</div>
 <footer>Last updated Dec 2026 · leadharbor on Apify</footer></body></html>

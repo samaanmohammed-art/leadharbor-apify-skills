@@ -41,7 +41,7 @@ Do NOT use for personal/consumer emails — this returns business contact detail
 
 ## Output (flat rows, one per business; verified fields, 19 Dec 2026)
 - `allEmails` — MX-checked email addresses found for the business.
-- `emailStatus` — `valid`, `risky-role`, or `invalid`.
+- `emailStatus` — `valid`, `risky-role`, `invalid`, or `unverified` (check off or lookup failed). With `onlyWithEmail` and `verifyEmails` on, a business whose only address is `invalid` is not delivered or charged.
 - `contactName` / `contactRole` — named contact/owner and role where available.
 - `mapsUrl` — Google Maps listing URL; `placeId` — Google place identifier.
 Plus business listing details (name, phone, website, address, category) where available.
@@ -52,7 +52,7 @@ MX-checked means the email domain accepts mail; it does not guarantee a specific
 - API: `POST https://api.apify.com/v2/acts/leadharbor~google-maps-verified-email-scraper/run-sync-get-dataset-items` with `Authorization: Bearer <APIFY_TOKEN>` and the JSON input as body.
 
 ## Failure modes
-- Low email rate: many businesses don't publish emails; a measured example showed ~45% of listings with email. Widen category/city or accept phone/website-only rows.
+- Low email rate: many businesses don't publish emails; a test on 18 Dec 2026 showed ~45% of listings with email (before dead-domain rows were dropped). Widen category/city or accept phone/website-only rows.
 - 0 results: check `searchTerms` wording and `location` format (e.g. "New York, NY"); try a broader category or nearby city.
 - Auth error: ask the user for their Apify token; never hard-code one.
 - Compliance: remind the user to follow local outreach/privacy law (GDPR/CAN-SPAM etc.) before emailing.

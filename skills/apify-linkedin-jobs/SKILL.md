@@ -30,7 +30,7 @@ Do NOT use for LinkedIn profiles/people search — this Actor returns job listin
   "keywords": ["software engineer"],
   "location": "New York, United States",
   "maxJobsPerKeyword": 50,
-  "datePosted": "pastWeek",
+  "datePosted": "week",
   "titleInclude": ["engineer"],
   "fetchDetails": false
 }
